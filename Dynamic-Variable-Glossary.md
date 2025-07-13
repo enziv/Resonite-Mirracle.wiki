@@ -1,31 +1,37 @@
 > Work in progress, see [#44](https://github.com/enziv/Resonite-Mirracle/issues/44)
 
+Format:
+**dynvarname** (data type)
+* Default (out of box) value
+* Location in slot hierarchy
+* (If so) name of slot/system driving this dynvar
+
+short description
+
 # SETTINGS
 
 ## Camera
 
 ### **myr/camera.Angle** (float)
-* Default Value:
+* Default Value: 55
 * Location(s):
 * Driven by: 
 
-
-
+height offset of the camera target slot positioned at the user, 0-100 value fed to ValueGradientDriver which outputs float3 y-1 to y+0.25
 
 ### **myr/camera.Height** (float)
-* Default Value:
+* Default Value: 40
 * Location(s):
 * Driven by: 
 
-
-
+height of 2D Camera relative to Camera Anchor, 0-100 value fed to ValueGradientDriver which outputs float3 y-1024 to y+1024
 
 ### **myr/camera.FOV** (float)
-* Default Value:
+* Default Value: 90
 * Location(s):
 * Driven by: 
 
-
+FOV value of 2D Camera
 
 ***
 
