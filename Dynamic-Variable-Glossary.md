@@ -1,60 +1,272 @@
-super rough here just laying it all out
+> Work in progress, see [#44](https://github.com/enziv/Resonite-Mirracle/issues/44)
 
-LIVE SETTINGS
+# SETTINGS
 
-myr/camera.ResolutionMultiplier
-myr/camera.Resolution
-myr/camera.Angle
-myr/camera.Height
-myr/camera.FOV
-myr/camera.Shadows
-myr/camera.FarClip
+## Camera
 
-myr/quickbar.Enabled
-myr/quickbar.hasDecoupledToggle
-myr/quickbar.hasPresets
-
-STATE
-
-World/myr.PivotMode
-myr/Power
-
-COMMON DATA
-
-myr/facetRoot
-myr/facet.isNotInUserspace
-
-myr/Version
-myr/majorUpdate
-myr/isOutOfDate
+### **myr/camera.Angle** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
 
 
-SAVING DATA
-
-myr/settingsBools1
-
-myr/data.DefaultPresets1
-myr/data.DefaultSettings1
-
-myr/data.CloudPresets1
-myr/data.CloudSettings1
 
 
-myr/preset1.FOV
-myr/preset1.Angle
-myr/preset1.Height
+### **myr/camera.Height** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
 
-myr/preset2.FOV
-myr/preset2.Angle
-myr/preset2.Height
 
-myr/preset3.FOV
-myr/preset3.Angle
-myr/preset3.Height
 
-myr/preset4.FOV
-myr/preset4.Angle
-myr/preset4.Height
+
+### **myr/camera.FOV** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+***
+
+### **myr/camera.ResolutionMultiplier** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/camera.Resolution** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+
+### **myr/camera.Shadows** (bool)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+
+### **myr/camera.FarClip** (bool)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+## Quickbar
+
+### **myr/quickbar.Enabled** (bool)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/quickbar.hasDecoupledToggle**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/quickbar.hasPresets**
+* Default Value:
+* Location(s):
+* Driven by:  
+
+
+
+# STATE
+
+### **World/myr.PivotMode** (bool)
+* Default Value: False
+* Location(s): Logic/Camera/Camera Root/Camera Anchor
+* Driven by: ValueVariableDriver
+
+Global state of decoupled mode
+
+### **myr/Power** (bool)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+
+# COMMON DATA
+
+### **myr/facetRoot**
+* Default Value:
+* Location(s):
+* Driven by:  
+
+
+
+### **myr/facet.isNotInUserspace**
+* Default Value:
+* Location(s):
+* Driven by:  
+
+
+
+***
+
+### **myr/Version** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/majorUpdate**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/isOutOfDate**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+# SAVING DATA
+
+### **myr/settingsBools1**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+
+### **myr/data.DefaultPresets1**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/data.DefaultSettings1**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/data.CloudPresets1**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/data.CloudSettings1**
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+## Preset 1
+
+### **myr/preset1.FOV** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/preset1.Angle** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/preset1.Height** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+## Preset 2
+
+### **myr/preset2.FOV** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/preset2.Angle** (float)
+* Default Value:
+* Location(s):
+* Driven by:  
+
+
+
+### **myr/preset2.Height** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+## Preset 3
+
+### **myr/preset3.FOV** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/preset3.Angle** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/preset3.Height** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+## Preset 4
+
+### **myr/preset4.FOV** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/preset4.Angle** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
+### **myr/preset4.Height** (float)
+* Default Value:
+* Location(s):
+* Driven by: 
+
+
+
 
 cloud
 U-Engi.publicFolder
@@ -63,10 +275,3 @@ U-Engi.mirracle.currentVersion
 
 U-Engi.mirracle.presetData1
 U-Engi.mirracle.settingsData1
-
-
-
-
-!!! Impulses !!!
-
-myr.spawnPublicFolder
